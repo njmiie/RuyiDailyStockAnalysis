@@ -1,0 +1,98 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Ignoring longbridge: markers 'platform_system == "Linux" and python_version < "3.12"' don't match your environment
+Collecting python-dotenv>=1.0.0 (from -r requirements_build.txt (line 6))
+  Using cached python_dotenv-1.2.2-py3-none-any.whl (22 kB)
+Collecting tenacity>=8.2.0 (from -r requirements_build.txt (line 7))
+  Using cached tenacity-9.1.4-py3-none-any.whl (28 kB)
+Collecting sqlalchemy>=2.0.0 (from -r requirements_build.txt (line 8))
+  Using cached sqlalchemy-2.0.51-cp313-cp313-win_amd64.whl (2.1 MB)
+Collecting schedule>=1.2.0 (from -r requirements_build.txt (line 9))
+  Using cached schedule-1.2.2-py3-none-any.whl (12 kB)
+Collecting exchange-calendars>=4.13.0 (from -r requirements_build.txt (line 10))
+  Using cached exchange_calendars-4.13.2-py3-none-any.whl (213 kB)
+Collecting efinance>=0.5.5 (from -r requirements_build.txt (line 13))
+  Using cached efinance-0.5.8-py3-none-any.whl (75 kB)
+Collecting akshare>=1.12.0 (from -r requirements_build.txt (line 14))
+  Using cached akshare-1.18.64-py3-none-any.whl (1.1 MB)
+Collecting tushare>=1.4.0 (from -r requirements_build.txt (line 15))
+  Using cached tushare-1.4.29-py3-none-any.whl (142 kB)
+Collecting pytdx>=1.72 (from -r requirements_build.txt (line 16))
+  Using cached pytdx-1.72.tar.gz (80 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting baostock>=0.8.0 (from -r requirements_build.txt (line 17))
+  Using cached baostock-0.9.3-py3-none-any.whl (51 kB)
+Collecting yfinance>=0.2.0 (from -r requirements_build.txt (line 18))
+  Using cached yfinance-1.5.1-py2.py3-none-any.whl (144 kB)
+Collecting longbridge<5,>=4.0.5 (from -r requirements_build.txt (line 23))
+  Using cached longbridge-4.3.3-cp313-cp313-win_amd64.whl (11.0 MB)
+Collecting tickflow>=0.1.24 (from -r requirements_build.txt (line 24))
+  Using cached tickflow-0.1.24-py3-none-any.whl (43 kB)
+Collecting lark-oapi>=1.0.0 (from -r requirements_build.txt (line 28))
+  Using cached lark_oapi-1.7.1-py3-none-any.whl (7.8 MB)
+Collecting pandas>=2.0.0 (from -r requirements_build.txt (line 31))
+  Using cached pandas-3.0.3-cp313-cp313-win_amd64.whl (9.8 MB)
+Collecting pypinyin>=0.50.0 (from -r requirements_build.txt (line 32))
+  Using cached pypinyin-0.55.0-py2.py3-none-any.whl (840 kB)
+Collecting openpyxl>=3.1.0 (from -r requirements_build.txt (line 33))
+  Using cached openpyxl-3.1.5-py2.py3-none-any.whl (250 kB)
+Collecting numpy>=1.24.0 (from -r requirements_build.txt (line 34))
+  Using cached numpy-2.5.1-cp313-cp313-win_amd64.whl (12.4 MB)
+Collecting json-repair>=0.55.1 (from -r requirements_build.txt (line 35))
+  Using cached json_repair-0.61.5-py3-none-any.whl (49 kB)
+Collecting orjson<4,>=3.10 (from -r requirements_build.txt (line 36))
+  Using cached orjson-3.11.9-cp313-cp313-win_amd64.whl (127 kB)
+Collecting litellm!=1.82.7,!=1.82.8,<2.0.0,>=1.80.10 (from -r requirements_build.txt (line 40))
+  Using cached litellm-1.92.0.tar.gz (15.1 MB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): still running...
+  Preparing metadata (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Preparing metadata (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [24 lines of output]
+      Python reports SOABI: cp313-win_amd64
+      Computed rustc target triple: x86_64-pc-windows-msvc
+      Installation directory: C:\Users\ASUS\AppData\Local\puccinialin\puccinialin\Cache
+      Rustup already downloaded
+      Installing rust to C:\Users\ASUS\AppData\Local\puccinialin\puccinialin\Cache\rustup
+      warn: It looks like you have an existing rustup settings file at:
+      warn: C:\Users\ASUS\AppData\Local\puccinialin\puccinialin\Cache\rustup\settings.toml
+      warn: Rustup will install the default toolchain as specified in the settings file,
+      warn: instead of the one inferred from the default host triple.
+      warn: installing msvc toolchain without its prerequisites
+      info: profile set to minimal
+      info: setting default host triple to x86_64-pc-windows-msvc
+      warn: Updating existing toolchain, profile choice will be ignored
+      info: syncing channel updates for stable-x86_64-pc-windows-msvc
+      info: default toolchain set to stable-x86_64-pc-windows-msvc
+      Checking if cargo is installed
+      cargo 1.97.0 (c980f4866 2026-06-30)
+      
+      Cargo, the Rust package manager, is not installed or is not on PATH.
+      This package requires Rust and Cargo to compile extensions. Install it through
+      the system's package manager or via https://rustup.rs/
+      
+      Checking for Rust toolchain....
+      Rust not found, installing into a temporary directory
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
+
+× Encountered error while generating package metadata.
+╰─> litellm
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
