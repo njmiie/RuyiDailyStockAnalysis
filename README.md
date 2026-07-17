@@ -2,8 +2,8 @@
 
 # 📈 如意金股（RuyiDailyStockAnalysis）
 
-[![GitHub stars](https://img.shields.io/github/stars/ZhuLinsen/daily_stock_analysis?style=social)](https://github.com/ZhuLinsen/daily_stock_analysis/stargazers)
-[![CI](https://github.com/ZhuLinsen/daily_stock_analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/ZhuLinsen/daily_stock_analysis/actions/workflows/ci.yml)
+[![GitHub stars](https://img.shields.io/github/stars/njmiie/RuyiDailyStockAnalysis?style=social)](https://github.com/njmiie/RuyiDailyStockAnalysis/stargazers)
+[![CI](https://github.com/njmiie/RuyiDailyStockAnalysis/actions/workflows/ci.yml/badge.svg)](https://github.com/njmiie/RuyiDailyStockAnalysis/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-Ready-2088FF?logo=github-actions&logoColor=white)](https://github.com/features/actions)
@@ -200,7 +200,7 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/ZhuLinsen/daily_stock_analysis.git && cd daily_stock_analysis
+git clone https://github.com/njmiie/RuyiDailyStockAnalysis.git && cd RuyiDailyStockAnalysis
 
 # 安装依赖
 pip install -r requirements.txt
@@ -335,7 +335,7 @@ python main.py --webui-only
 
 ## 📄 License
 
-[MIT License](LICENSE) © 2026 ZhuLinsen
+[MIT License](LICENSE) © 2026 宁佳萌
 
 欢迎在二次开发或引用时注明本仓库来源，感谢支持项目持续维护。
 
